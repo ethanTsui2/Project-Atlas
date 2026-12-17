@@ -1,6 +1,6 @@
 # Project Atlas
 
-Project Atlas is a 5-DOF desktop robotic manipulator that I designed, 3D printed, assembled, wired, programmed, tested, and improved from scratch.
+Project Atlas is a 4-DOF desktop robotic manipulator with a gripper that I designed, 3D printed, assembled, wired, programmed, tested, and improved from scratch.
 
 <p align="center">
   <img src="docs/assets/atlas-photo.jpeg" alt="Completed Project Atlas robotic arm" width="760">
