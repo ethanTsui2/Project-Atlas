@@ -1,7 +1,7 @@
 
 /*
   Project Atlas
-  Basic 5-DOF Servo Controller
+  Basic 5-Servo Controller (4-DOF arm + gripper)
 
   Uses:
   - Arduino Nano
